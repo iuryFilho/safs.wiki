@@ -1,4 +1,4 @@
-# Documentação
+# Documentação dos Arquivos Estáticos
 
 ## Descrição
 
