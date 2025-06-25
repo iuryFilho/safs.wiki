@@ -1,4 +1,4 @@
-# Documentação dos Arquivos Estáticos
+# Documentação do Diretório `src/static/`
 
 ## Descrição
 
