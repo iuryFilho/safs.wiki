@@ -17,10 +17,12 @@ O arquivo `src/app.py` é o ponto de entrada principal da aplicação SAFS. Ele 
 
 ## Blueprints Registrados
 
--   `/` → `src/routes/home_route.py`
--   `/config` → `src/routes/config_route.py`
--   `/generation` → `src/routes/generation_route.py`
--   `/tutorial` → `src/routes/tutorial_route.py`
+| Prefixo de URL | Arquivo               | Descrição                                      |
+| -------------- | --------------------- | ---------------------------------------------- |
+| `/`            | `home_route.py`       | Página inicial                                 |
+| `/config`      | `config_route.py`     | Configuração do sistema                        |
+| `/generation`  | `generation_route.py` | Geração de gráficos e exportação de resultados |
+| `/tutorial`    | `tutorial_route.py`   | Página de tutorial                             |
 
 ## Parâmetros de Execução
 
