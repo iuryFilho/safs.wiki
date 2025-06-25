@@ -1,4 +1,4 @@
-# Documentação dos Templates
+# Documentação do Diretório `src/templates/`
 
 ## Descrição
 
