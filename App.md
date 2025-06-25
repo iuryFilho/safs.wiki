@@ -4,8 +4,6 @@
 
 O arquivo `src/app.py` é o ponto de entrada principal da aplicação SAFS. Ele é responsável por criar e configurar a aplicação Flask, registrar os blueprints das rotas e iniciar o servidor web.
 
----
-
 ## Estrutura do Arquivo
 
 -   **Função `create_app`**  
