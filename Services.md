@@ -1,8 +1,8 @@
-# Documentação do Diretório `src/services`
+# Documentação do Diretório `src/services/`
 
 ## Descrição
 
-O diretório `src/services` centraliza a lógica de negócio e utilitários do sistema SAFS, organizando funções essenciais para manipulação de dados, geração de gráficos, exportação de resultados, configuração, métricas, cargas, caminhos de arquivos e simulações. Abaixo, detalhamos cada módulo, suas principais classes, funções e métodos.
+O diretório `src/services/` centraliza a lógica de negócio e utilitários do sistema SAFS, organizando funções essenciais para manipulação de dados, geração de gráficos, exportação de resultados, configuração, métricas, cargas, caminhos de arquivos e simulações. Abaixo, detalhamos cada módulo, suas principais classes, funções e métodos.
 
 ## Visão Geral dos Módulos
 
@@ -141,17 +141,17 @@ O diretório `src/services` centraliza a lógica de negócio e utilitários do s
 
 ## Referências
 
--   [services/](../../tree/master/src/services)
--   [compilation.py](../../blob/master/src/services/compilation.py)
--   [config_utils.py](../../blob/master/src/services/config_utils.py)
--   [exportation.py](../../blob/master/src/services/exportation.py)
--   [generation.py](../../blob/master/src/services/generation.py)
--   [loads_utils.py](../../blob/master/src/services/loads_utils.py)
--   [metrics_utils.py](../../blob/master/src/services/metrics_utils.py)
--   [path_utils.py](../../blob/master/src/services/path_utils.py)
--   [plotting.py](../../blob/master/src/services/plotting.py)
--   [simulation_utils.py](../../blob/master/src/services/simulation_utils.py)
--   [utils.py](../../blob/master/src/services/utils.py)
+-   [src/services/](../../tree/master/src/services)
+-   [src/services/compilation.py](../../blob/master/src/services/compilation.py)
+-   [src/services/config_utils.py](../../blob/master/src/services/config_utils.py)
+-   [src/services/exportation.py](../../blob/master/src/services/exportation.py)
+-   [src/services/generation.py](../../blob/master/src/services/generation.py)
+-   [src/services/loads_utils.py](../../blob/master/src/services/loads_utils.py)
+-   [src/services/metrics_utils.py](../../blob/master/src/services/metrics_utils.py)
+-   [src/services/path_utils.py](../../blob/master/src/services/path_utils.py)
+-   [src/services/plotting.py](../../blob/master/src/services/plotting.py)
+-   [src/services/simulation_utils.py](../../blob/master/src/services/simulation_utils.py)
+-   [src/services/utils.py](../../blob/master/src/services/utils.py)
 
 ## Mais Informações
 
