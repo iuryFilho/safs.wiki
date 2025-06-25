@@ -1,4 +1,4 @@
-# Documentação da pasta `src/data`
+# Documentação da pasta `src/data/`
 
 ## Descrição
 
