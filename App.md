@@ -2,7 +2,7 @@
 
 ## Descrição
 
-O arquivo [`src/app.py`](src/app.py) é o ponto de entrada principal da aplicação SAFS. Ele é responsável por criar e configurar a aplicação Flask, registrar os blueprints das rotas e iniciar o servidor web.
+O arquivo [`src/app.py`](../../blob/master/src/app.py) é o ponto de entrada principal da aplicação SAFS. Ele é responsável por criar e configurar a aplicação Flask, registrar os blueprints das rotas e iniciar o servidor web.
 
 ## Estrutura do Arquivo
 
@@ -17,10 +17,10 @@ O arquivo [`src/app.py`](src/app.py) é o ponto de entrada principal da aplicaç
 
 ## Blueprints Registrados
 
-- `/` → `src/routes/home_route.py`
-- `/config` → `src/routes/config_route.py`
-- `/generation` → `src/routes/generation_route.py`
-- `/tutorial` → `src/routes/tutorial_route.py`
+- `/` → [`src/routes/home_route.py`](../../blob/master/src/routes/home_route.py)
+- `/config` → [`src/routes/config_route.py`](../../blob/master/src/routes/config_route.py)
+- `/generation` → [`src/routes/generation_route.py`](../../blob/master/src/routes/generation_route.py)
+- `/tutorial` → [`src/routes/tutorial_route.py`](../../blob/master/src/routes/tutorial_route.py)
 
 ## Parâmetros de Execução
 
