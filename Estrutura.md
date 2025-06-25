@@ -1,8 +1,6 @@
-# Documentação
+# Estrutura
 
-## Estrutura
-
-### Outros arquivos
+## Outros arquivos
 
 Arquivos e pastas auxiliares na raiz do projeto:
 
@@ -10,14 +8,14 @@ Arquivos e pastas auxiliares na raiz do projeto:
 -   `requirements.txt`: Dependências Python necessárias para executar o projeto.
 -   `README.md`: Instruções gerais de uso e instalação do SAFS.
 
-### src/
+## src/
 
 Contém o código-fonte principal da aplicação. Para mais detalhes sobre a aplicação, consulte a página [App](https://github.com/iuryFilho/safs/wiki/App).
 
 -   Arquivos:
     -   `app.py`: Ponto de entrada da aplicação Flask.
 
-#### src/data/
+### src/data/
 
 Armazena dados estáticos e configurações relacionadas à aplicação. Para mais detalhes sobre os dados, consulte a página [Data](https://github.com/iuryFilho/safs/wiki/Data).
 
@@ -25,7 +23,7 @@ Armazena dados estáticos e configurações relacionadas à aplicação. Para ma
 -   Arquivos:
     -   `metric_data.py` — contém dados relacionados a métricas.
 
-#### src/routes/
+### src/routes/
 
 Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para mais detalhes sobre as rotas, consulte a página [Routes](https://github.com/iuryFilho/safs/wiki/Routes).
 
@@ -36,7 +34,7 @@ Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para m
     -   `home_route.py`: Rota da página inicial.
     -   `tutorial_route.py`: Rota da página de tutorial.
 
-#### src/services/
+### src/services/
 
 Módulos de serviço e utilitários usados pela aplicação, como manipulação de arquivos, geração de gráficos, exportação de resultados, etc. Para mais detalhes sobre os serviços, consulte a página [Services](https://github.com/iuryFilho/safs/wiki/Services).
 
@@ -52,7 +50,7 @@ Módulos de serviço e utilitários usados pela aplicação, como manipulação 
     -   `simulation_utils.py`: Manipulação de resultados de simulações.
     -   `loads_utils.py`: Cálculo e filtragem de cargas.
 
-#### src/static/
+### src/static/
 
 Arquivos estáticos utilizados pela aplicação web (JavaScript, CSS, imagens, etc). Para mais detalhes sobre os arquivos estáticos, consulte a página [Static](https://github.com/iuryFilho/safs/wiki/Static).
 
@@ -61,7 +59,7 @@ Arquivos estáticos utilizados pela aplicação web (JavaScript, CSS, imagens, e
     -   `navbarForm.js`: Scripts para o formulário da barra de navegação.
     -   `mainForm.js`: Scripts para manipulação do formulário principal da página _Geração_.
 
-#### src/templates/
+### src/templates/
 
 Templates HTML/Jinja2 usados para renderizar as páginas da aplicação. Todos os templates herdam de um template base para manter consistência visual e podem utilizar macros para reutilização de código. Para mais detalhes sobre os templates, consulte a página [Templates](https://github.com/iuryFilho/safs/wiki/Templates).
 
