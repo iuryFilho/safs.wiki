@@ -1,6 +1,6 @@
 # Documentação
 
-## [Estrutura do projeto](https://github.com/iuryFilho/safs/wiki/Structure)
+## [Estrutura do projeto](https://github.com/iuryFilho/safs/wiki/Estrutura)
 ## Mais Detalhes
 ### app.py: [App](https://github.com/iuryFilho/safs/wiki/App)
 ### src/data: [Data](https://github.com/iuryFilho/safs/wiki/Data)
