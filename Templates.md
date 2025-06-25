@@ -2,7 +2,7 @@
 
 ## Descrição
 
-A pasta `src/templates/` contém todos os arquivos de template utilizados pela aplicação. Os templates são escritos em **Jinja2**, permitindo a criação de páginas HTML dinâmicas e reutilizáveis. Todos os templates herdam de um template base, garantindo consistência visual e facilitando a manutenção.
+A pasta `src/templates/` contém todos os arquivos de template utilizados pela aplicação. Os templates são escritos em **Jinja2**, permitindo a criação de páginas HTML dinâmicas e reutilizáveis. Todos os templates herdam de um template base, garantindo consistência visual e facilitando a manutenção. Além disso, foi utilizado o framework **Bootstrap** para estilização e responsividade das páginas.
 
 ## Estrutura dos Arquivos
 
