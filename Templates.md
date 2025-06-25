@@ -1,4 +1,4 @@
-# Documentação
+# Documentação dos Templates
 
 ## Descrição
 
