@@ -12,14 +12,14 @@ Arquivos e pastas auxiliares na raiz do projeto:
 
 ### src/
 
-Contém o código-fonte principal da aplicação. Para mais detalhes sobre a aplicação, consulte a página [App]().
+Contém o código-fonte principal da aplicação. Para mais detalhes sobre a aplicação, consulte a página [App](https://github.com/iuryFilho/safs/wiki/App).
 
 -   Arquivos:
     -   `app.py`: Ponto de entrada da aplicação Flask.
 
 #### src/data/
 
-Armazena dados estáticos e configurações relacionadas à aplicação. Para mais detalhes sobre os dados, consulte a página [Data]().
+Armazena dados estáticos e configurações relacionadas à aplicação. Para mais detalhes sobre os dados, consulte a página [Data](https://github.com/iuryFilho/safs/wiki/Data).
 
 -   **Nomenclatura:** `<nome_do_dado>_data.py`
 -   Arquivos:
@@ -27,7 +27,7 @@ Armazena dados estáticos e configurações relacionadas à aplicação. Para ma
 
 #### src/routes/
 
-Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para mais detalhes sobre as rotas, consulte a página [Routes]().
+Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para mais detalhes sobre as rotas, consulte a página [Routes](https://github.com/iuryFilho/safs/wiki/Routes).
 
 -   **Nomenclatura:** `<nome_da_rota>_route.py`
 -   Arquivos:
@@ -38,7 +38,7 @@ Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para m
 
 #### src/services/
 
-Módulos de serviço e utilitários usados pela aplicação, como manipulação de arquivos, geração de gráficos, exportação de resultados, etc. Para mais detalhes sobre os serviços, consulte a página [Services]().
+Módulos de serviço e utilitários usados pela aplicação, como manipulação de arquivos, geração de gráficos, exportação de resultados, etc. Para mais detalhes sobre os serviços, consulte a página [Services](https://github.com/iuryFilho/safs/wiki/Services).
 
 -   Arquivos:
     -   `compilation.py`: Compilação e processamento de dados de simulação.
@@ -54,7 +54,7 @@ Módulos de serviço e utilitários usados pela aplicação, como manipulação 
 
 #### src/static/
 
-Arquivos estáticos utilizados pela aplicação web (JavaScript, CSS, imagens, etc). Para mais detalhes sobre os arquivos estáticos, consulte a página [Static]().
+Arquivos estáticos utilizados pela aplicação web (JavaScript, CSS, imagens, etc). Para mais detalhes sobre os arquivos estáticos, consulte a página [Static](https://github.com/iuryFilho/safs/wiki/Static).
 
 -   Arquivos:
     -   `forms.js`: Funções utilitárias para formulários.
@@ -63,7 +63,7 @@ Arquivos estáticos utilizados pela aplicação web (JavaScript, CSS, imagens, e
 
 #### src/templates/
 
-Templates HTML/Jinja2 usados para renderizar as páginas da aplicação. Todos os templates herdam de um template base para manter consistência visual e podem utilizar macros para reutilização de código. Para mais detalhes sobre os templates, consulte a página [Templates]().
+Templates HTML/Jinja2 usados para renderizar as páginas da aplicação. Todos os templates herdam de um template base para manter consistência visual e podem utilizar macros para reutilização de código. Para mais detalhes sobre os templates, consulte a página [Templates](https://github.com/iuryFilho/safs/wiki/Templates).
 
 -   Arquivos:
     -   `home.jinja`: Página inicial.
