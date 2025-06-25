@@ -129,7 +129,7 @@ O diretório `src/services/` centraliza a lógica de negócio e utilitários do 
     -   `to_float(*values)`: Converte strings para floats.
     -   `get_separator(path)`: Descobre separador de CSV.
     -   `extract_labels(directories, raw_labels)`: Extrai rótulos de diretórios.
-    -   `capitalize_first_letters(*strings)`: Capitaliza primeiras letras.
+    -   `get_prefix(graph_type: str, metric_type: str)`: Obtém um prefixo a partir do tipo do gráfico e do tipo da métrica.
 
 ## Fluxo Típico de Uso
 
