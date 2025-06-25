@@ -1,4 +1,4 @@
-# Estrutura
+# Estrutura do Projeto
 
 ## Descrição
 
