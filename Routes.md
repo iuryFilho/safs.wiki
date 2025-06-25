@@ -1,4 +1,4 @@
-# Documentação das Rotas
+# Documentação da Pasta `src/routes/`
 
 ## Descrição
 
