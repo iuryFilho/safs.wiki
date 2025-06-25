@@ -48,3 +48,7 @@ python src/app.py --port 8000 --no-debug
 -   [src/routes/config_route.py](../../blob/master/src/routes/config_route.py)
 -   [src/routes/generation_route.py](../../blob/master/src/routes/generation_route.py)
 -   [src/routes/tutorial_route.py](../../blob/master/src/routes/tutorial_route.py)
+
+## Mais Informações
+
+- Documentação do Flask: [Flask Documentation](https://flask.palletsprojects.com/)
