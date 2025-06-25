@@ -51,6 +51,7 @@ A pasta `src/static/` contém arquivos estáticos utilizados pela aplicação we
 
 ## Referências
 
+-   [src/static/](../../tree/master/src/static/)
 -   [src/static/forms.js](../../blob/master/src/static/forms.js)
 -   [src/static/navbarForm.js](../../blob/master/src/static/navbarForm.js)
 -   [src/static/mainForm.js](../../blob/master/src/static/mainForm.js)
