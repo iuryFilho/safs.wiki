@@ -1,4 +1,4 @@
-# Documentação dos Dados
+# Documentação da pasta `data`
 
 ## Descrição
 
