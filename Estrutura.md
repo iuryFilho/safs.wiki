@@ -1,5 +1,9 @@
 # Estrutura
 
+## Descrição
+
+Esta página contém a documentação sobre a estrutura do projeto. Esta documentação descreve a organização dos arquivos e pastas, bem como o propósito de cada um deles.
+
 ## Outros arquivos
 
 Arquivos e pastas auxiliares na raiz do projeto:
