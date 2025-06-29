@@ -53,4 +53,4 @@ python src/app.py --port 8000 --debug
 
 ## Mais Informações
 
-- Documentação do Flask: [Flask Documentation](https://flask.palletsprojects.com/)
+- [Documentação do Flask](https://flask.palletsprojects.com/)
