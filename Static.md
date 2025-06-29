@@ -2,11 +2,11 @@
 
 ## Descrição
 
-A pasta `src/static/` contém arquivos estáticos utilizados pela aplicação web SAFS. Esses arquivos incluem scripts JavaScript responsáveis pela interação dinâmica dos formulários, manipulação da barra de navegação e outras funcionalidades do frontend.
+A pasta `src/static/` contém arquivos estáticos utilizados pela aplicação web SAFS. Esses arquivos incluem scripts JavaScript responsáveis pela interação dinâmica dos formulários, manipulação da barra de navegação, funcionalidades do frontend e recursos visuais.
 
-## Estrutura dos Arquivos
+## Arquivos
 
--   **`forms.js`**  
+-   ### forms.js  
     Funções utilitárias reutilizáveis em toda a aplicação web:
 
     -   `getElementValue(id)`: Retorna o valor de um elemento pelo ID.
@@ -20,18 +20,20 @@ A pasta `src/static/` contém arquivos estáticos utilizados pela aplicação we
     -   `selectAllTextCheckboxes(listName, prefix)`: Marca todos os checkboxes e habilita os campos de texto associados.
     -   `deselectAllTextCheckboxes(listName, prefix)`: Desmarca todos os checkboxes e desabilita os campos de texto associados.
     -   `createToastFunction(id)`: Cria uma função para exibir mensagens toast.
+    -   `getGroupedMetrics()`: Retorna métricas agrupadas.
     -   `getLoads(graphConfig)`: Extrai e organiza os valores de cargas do formulário.
     -   `setLoads(graphConfig)`: Preenche os campos de carga do formulário a partir de uma configuração.
 
--   **`navbarForm.js`**  
+-   ### navbarForm.js  
     Responsável pelo comportamento do formulário da barra de navegação:
 
     -   Intercepta o submit do formulário para evitar recarregamento da página.
     -   `clearSession()`: Exibe confirmação, envia requisição POST para `/config/clear-session` e recarrega a página ao limpar a sessão.
     -   Usa `assignSubmitFunction` para associar o botão "Limpar Sessão" à função `clearSession`.
 
--   **`mainForm.js`**  
+-   ### mainForm.js
     Script principal da página de geração de gráficos:
+
     -   Atualiza a saída de depuração (`debug-output`) em tempo real conforme o formulário é alterado.
     -   Gerencia eventos de submit para:
         -   Carregar diretório (`/config/load-directory`)
