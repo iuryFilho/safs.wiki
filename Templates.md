@@ -87,5 +87,5 @@ Os principais blocos definidos em `__base__.jinja` são:
 
 ## Mais Informações
 
--   Documentação do Jinja2: [Jinja2 Documentation](https://jinja.palletsprojects.com/)
--   Documentação do Bootstrap: [Bootstrap Documentation](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+-   [Documentação do Jinja2](https://jinja.palletsprojects.com/)
+-   [Documentação do Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
