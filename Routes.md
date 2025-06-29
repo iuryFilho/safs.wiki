@@ -35,8 +35,11 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 ### Home (`home_route.py`)
 
 -   #### GET /
-    Renderiza a página inicial.  
-    **Função:** `index()`  
+
+    Renderiza a página inicial.
+
+    **Função:** `index()`
+
     **Template:** `home.jinja`
 
 ### Configuração (`config_route.py`)
@@ -44,6 +47,7 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/clear-session
 
     Limpa todos os dados da sessão.
+
     **Função:** `clear_session()`
 
     **Fluxo:**
@@ -53,7 +57,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/load-directory
 
     Carrega os diretórios de simulação a partir do diretório base informado.
+
     **Função:** `load_directory()`
+
     **Requisição:**
 
     -   `base-directory` (diretório base para carregar as simulações)
@@ -72,7 +78,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/load-config
 
     Carrega uma configuração salva de um arquivo.
+
     **Função:** `load_config()`
+
     **Requisição:**
 
     -   `input-config` (caminho do arquivo de configuração a ser carregado)
@@ -86,7 +94,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/save-config
 
     Salva a configuração atual em um arquivo.
+
     **Função:** `save_config()`
+
     **Requisição:**
 
     -   `output-config` (caminho do arquivo onde a configuração será salva)
@@ -108,7 +118,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/update-metric-type
 
     Atualiza o tipo de métrica selecionado.
+
     **Função:** `update_metric_type()`
+
     **Requisição:**
 
     -   `metric-type` (tipo de métrica a ser atualizado)
@@ -121,7 +133,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /config/update-use-custom-loads
 
     Alterna entre cargas automáticas e personalizadas.
+
     **Função:** `update_use_custom_loads()`
+
     **Requisição:**
 
     -   `use-custom-loads` (booleano para indicar se deve usar cargas personalizadas)
@@ -135,8 +149,10 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 
 -   #### GET /generation/
 
-    Renderiza a página principal de geração de gráficos.  
-    **Função:** `index()`  
+    Renderiza a página principal de geração de gráficos.
+
+    **Função:** `index()`
+
     **Template:** `generation.jinja`
 
     **Fluxo:**
@@ -145,8 +161,10 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 
 -   #### POST /generation/generate-graphs
 
-    Gera os gráficos com base nas configurações enviadas pelo formulário.  
+    Gera os gráficos com base nas configurações enviadas pelo formulário.
+
     **Função:** `generate_graphs()`
+
     **Requisição:**
 
     -   `directory-list` (lista de diretórios selecionados)
@@ -185,7 +203,9 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 -   #### POST /generation/export-results
 
     Exporta os resultados em formato XLSX.
+
     **Função:** `export_results()`
+
     **Requisição:**
 
     -   `directory-list` (lista de diretórios selecionados)
@@ -206,8 +226,11 @@ A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas 
 ### Tutorial (`tutorial_route.py`)
 
 -   #### GET /tutorial/
-    Renderiza a página de tutorial.  
-    **Função:** `index()`  
+
+    Renderiza a página de tutorial.
+
+    **Função:** `index()`
+
     **Template:** `tutorial.jinja`
 
 ## Exemplo de Registro dos Blueprints
