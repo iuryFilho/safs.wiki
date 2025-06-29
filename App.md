@@ -46,10 +46,10 @@ python src/app.py --port 8000 --debug
 ## Referências
 
 -   [src/app.py](../../blob/master/src/app.py)
--   [src/routes/home_route.py](../../blob/master/src/routes/home_route.py)
--   [src/routes/config_route.py](../../blob/master/src/routes/config_route.py)
--   [src/routes/generation_route.py](../../blob/master/src/routes/generation_route.py)
--   [src/routes/tutorial_route.py](../../blob/master/src/routes/tutorial_route.py)
+-   [src/routes/home_route.py](../blob/master/src/routes/home_route.py)
+-   [src/routes/config_route.py](../blob/master/src/routes/config_route.py)
+-   [src/routes/generation_route.py](../blob/master/src/routes/generation_route.py)
+-   [src/routes/tutorial_route.py](../blob/master/src/routes/tutorial_route.py)
 
 ## Mais Informações
 
