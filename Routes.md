@@ -4,7 +4,7 @@
 
 A aplicação SAFS utiliza o padrão **Blueprint** do Flask para organizar suas rotas em módulos separados, facilitando a manutenção e a escalabilidade. Cada blueprint corresponde a um conjunto de funcionalidades da aplicação, agrupando rotas relacionadas em arquivos distintos dentro de `src/routes/`.
 
-## Estrutura dos Arquivos
+## Arquivos
 
 -   **`home_route.py`**  
     Rota da página inicial. Exibe a tela de boas-vindas e orientações básicas.
@@ -169,4 +169,4 @@ def create_app():
 
 ## Mais Informações
 
--   Documentação do Flask: [Flask Documentation](https://flask.palletsprojects.com/)
+-   [Documentação do Flask](https://flask.palletsprojects.com/)
