@@ -27,7 +27,7 @@ O arquivo `src/app.py` é o ponto de entrada principal da aplicação SAFS. Ele 
 ## Parâmetros de Execução
 
 -   `--port`: Porta em que o servidor Flask será executado (padrão: 5000).
--   `--no-debug`: Desativa o modo de depuração (padrão: False). O modo de depuração permite recarregar automaticamente o servidor ao fazer alterações no código e exibe erros detalhados no navegador.
+-   `--debug`: Ativa o modo de depuração. O modo de depuração permite recarregar automaticamente o servidor ao fazer alterações no código e exibe erros detalhados no navegador.
 
 ## Exemplos de Execução
 
@@ -40,7 +40,7 @@ python src/app.py --port 8000
 ```
 
 ```bash
-python src/app.py --port 8000 --no-debug
+python src/app.py --port 8000 --debug
 ```
 
 ## Referências
