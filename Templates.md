@@ -4,21 +4,25 @@
 
 A pasta `src/templates/` contém todos os arquivos de template utilizados pela aplicação. Os templates são escritos em **Jinja2**, permitindo a criação de páginas HTML dinâmicas e reutilizáveis. Todos os templates herdam de um template base, garantindo consistência visual e facilitando a manutenção. Além disso, foi utilizado o framework **Bootstrap** para estilização e responsividade das páginas.
 
-## Estrutura dos Arquivos
+## Arquivos
 
--   **`__base__.jinja`**  
-    Template base da aplicação. Define a estrutura HTML principal, inclui o Bootstrap, barra de navegação fixa, área de conteúdo (`main`) e scripts comuns. Todos os outros templates herdam deste arquivo.
+-   ### \_\_base\_\_.jinja
 
--   **`__macros__.jinja`**  
+    Template base da aplicação. Define a estrutura HTML principal, inclui o Bootstrap, barra de navegação fixa, área de conteúdo (`main`), estilos CSS e scripts comuns. Todos os outros templates herdam deste arquivo.
+
+-   ### \_\_macros\_\_.jinja
+
     Contém macros reutilizáveis para geração de componentes HTML, como botões, campos de formulário, seções, selects e toasts. Facilita a padronização e reutilização de elementos em diferentes páginas.
 
--   **`home.jinja`**  
+-   ### home.jinja
+
     Página inicial do sistema. Apresenta uma mensagem de boas-vindas e orientações para o usuário iniciar o uso do painel.
 
--   **`generation.jinja`**  
+-   ### generation.jinja
+
     Página principal para geração de gráficos e exportação de resultados. Possui um formulário dinâmico para seleção de diretórios, métricas, configurações de gráficos e exportação.
 
--   **`tutorial.jinja`**  
+-   ### tutorial.jinja
     Página de tutorial passo a passo, explicando como utilizar as principais funcionalidades do sistema.
 
 ## Funcionamento dos Templates
@@ -35,7 +39,7 @@ O arquivo `__macros__.jinja` define funções reutilizáveis, como:
 -   `toast(name)`: Cria componentes de notificação (toast) para feedback ao usuário.
 -   `section(name)`: Cria seções identificáveis na página.
 -   `submit`, `button`: Gera botões de ação e submissão de formulários.
--   `input`, `select`: Gera campos de formulário padronizados.
+-   `input`, `select`, `radio`: Gera campos de formulário padronizados.
 
 Essas macros são importadas nos templates com `{% from "__macros__.jinja" import ... %}` e utilizadas para compor a interface de forma consistente.
 
