@@ -6,10 +6,23 @@ A pasta `src/data` armazena dados estáticos e configurações relacionadas à a
 
 ## Estrutura dos Arquivos
 
--   **`metric_data.py`**  
+-   ### `metrics_data.py`
+
     Contém:
+
     -   O dicionário `FILTERED_METRICS` com as métricas filtradas para cada tipo de agrupamento (`individual` e `grouped`).
     -   O dicionário `METRIC_GROUP_ALIASES` que define abreviações para os grupos de métricas.
+
+-   ### `default_data.py`
+
+    Contém:
+
+    -   O dicionário `DEFAULT_SESSION` com valores padrão para a sessão do usuário.
+    -   O dicionário `DEFAULT_DATA` com valores padrão para requisições.
+
+-   ### `translations_data.py`
+    Contém:
+    -   O dicionário `METRICS_PT` com traduções das métricas e textos usados na aplicação para o português.
 
 ## Exemplo de Uso
 
