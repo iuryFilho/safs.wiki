@@ -4,9 +4,7 @@
 
 Esta página contém a documentação sobre a estrutura do projeto. Esta documentação descreve a organização dos arquivos e pastas, bem como o propósito de cada um deles.
 
-## Outros arquivos
-
-Arquivos e pastas auxiliares na raiz do projeto:
+## Arquivos e Pastas na Raiz
 
 -   `.gitignore`: Arquivos e pastas ignorados pelo Git.
 -   `requirements.txt`: Dependências Python necessárias para executar o projeto.
@@ -23,15 +21,17 @@ Contém o código-fonte principal da aplicação. Para mais detalhes sobre a apl
 
 Armazena dados estáticos e configurações relacionadas à aplicação. Para mais detalhes sobre os dados, consulte a página [Data](https://github.com/iuryFilho/safs/wiki/Data).
 
--   **Nomenclatura:** `<nome_do_dado>_data.py`
+-   **Padrão:** `<nome>_data.py`
 -   Arquivos:
-    -   `metric_data.py` — contém dados relacionados a métricas.
+    -   `metrics_data.py`: contém dados relacionados a métricas.
+    -   `default_data.py`: contém valores padrões para a sessão e para requisições.
+    -   `translations_data.py`: contém traduções de strings usadas na aplicação.
 
 ### src/routes/
 
 Contém os Blueprints do Flask, responsáveis pelas rotas da aplicação. Para mais detalhes sobre as rotas, consulte a página [Routes](https://github.com/iuryFilho/safs/wiki/Routes).
 
--   **Nomenclatura:** `<nome_da_rota>_route.py`
+-   **Padrão:** `<nome_da_rota>_route.py`
 -   Arquivos:
     -   `config_route.py`: Rotas para configuração do sistema.
     -   `generation_route.py`: Rotas para geração de gráficos e exportação de resultados.
@@ -45,14 +45,15 @@ Módulos de serviço e utilitários usados pela aplicação, como manipulação 
 -   Arquivos:
     -   `compilation.py`: Compilação e processamento de dados de simulação.
     -   `exportation.py`: Exportação de resultados para XLSX.
-    -   `generation.py`: Geração de gráficos a partir dos dados.
-    -   `plotting.py`: Geração de gráficos.
+    -   `graph_generation.py`: Geração de gráficos a partir dos dados.
+    -   `plotting.py`: Plotagem de gráficos.
     -   `utils.py`: Funções utilitárias gerais.
     -   `path_utils.py`: Manipulação de caminhos e arquivos.
-    -   `config_utils.py`: Manipulação de configurações do sistema (criação, leitura e salvamento de arquivos de configuração em JSON).
-    -   `metrics_utils.py`: Manipulação e agrupamento de métricas.
+    -   `config_utils.py`: Manipulação de configurações de geração (criação, leitura e salvamento de arquivos de configuração em JSON).
+    -   `metrics_utils.py`: Manipulação de métricas.
     -   `simulation_utils.py`: Manipulação de resultados de simulações.
     -   `loads_utils.py`: Cálculo e filtragem de cargas.
+    -   `data_utils.py`: Manipulação de dados da sessão e de requisições.
 
 ### src/static/
 
@@ -69,7 +70,7 @@ Templates HTML/Jinja2 usados para renderizar as páginas da aplicação. Todos o
 
 -   Arquivos:
     -   `home.jinja`: Página inicial.
-    -   `generation.jinja`: Página de geração de gráficos.
+    -   `generation.jinja`: Página de geração de gráficos e exportação de resultados.
     -   `tutorial.jinja`: Página de tutorial.
     -   `__base__.jinja`: Template base para herança.
     -   `__macros__.jinja`: Macros reutilizáveis para os templates.
