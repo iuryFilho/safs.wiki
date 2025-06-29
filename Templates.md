@@ -78,12 +78,12 @@ Os principais blocos definidos em `__base__.jinja` são:
 
 ## Referências
 
--   [src/templates/](../../tree/master/src/templates/)
--   [src/templates/\_\_base\_\_.jinja](../../blob/master/src/templates/__base__.jinja)
--   [src/templates/\_\_macros\_\_.jinja](../../blob/master/src/templates/__macros__.jinja)
--   [src/templates/home.jinja](../../blob/master/src/templates/home.jinja)
--   [src/templates/generation.jinja](../../blob/master/src/templates/generation.jinja)
--   [src/templates/tutorial.jinja](../../blob/master/src/templates/tutorial.jinja)
+-   [src/templates/](../tree/master/src/templates/)
+-   [src/templates/\_\_base\_\_.jinja](../blob/master/src/templates/__base__.jinja)
+-   [src/templates/\_\_macros\_\_.jinja](../blob/master/src/templates/__macros__.jinja)
+-   [src/templates/home.jinja](../blob/master/src/templates/home.jinja)
+-   [src/templates/generation.jinja](../blob/master/src/templates/generation.jinja)
+-   [src/templates/tutorial.jinja](../blob/master/src/templates/tutorial.jinja)
 
 ## Mais Informações
 
