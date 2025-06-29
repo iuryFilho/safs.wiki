@@ -24,7 +24,7 @@ Armazena dados estáticos e configurações relacionadas à aplicação. Para ma
 -   **Padrão:** `<nome>_data.py`
 -   Arquivos:
     -   `metrics_data.py`: contém dados relacionados a métricas.
-    -   `default_data.py`: contém valores padrões para a sessão e para requisições.
+    -   `default_data.py`: contém valores padrão para a sessão e para requisições.
     -   `translations_data.py`: contém traduções de strings usadas na aplicação.
 
 ### src/routes/
