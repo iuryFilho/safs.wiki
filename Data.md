@@ -4,7 +4,7 @@
 
 A pasta `src/data` armazena dados estáticos e configurações relacionadas à aplicação. O único arquivo atualmente é `src/data/metric_data.py`, responsável por definir as métricas disponíveis e seus agrupamentos.
 
-## Estrutura dos Arquivos
+## Arquivos
 
 -   ### metrics_data.py
 
