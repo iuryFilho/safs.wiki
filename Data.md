@@ -30,6 +30,6 @@ Os dados definidos em `metric_data.py` são utilizados pelos módulos de serviç
 
 ## Referências
 
--   [src/data/](../../tree/master/src/data)
--   [src/data/metrics_data.py](../../blob/master/src/data/metrics_data.py)
--   [src/services/metrics_utils.py](../../blob/master/src/services/metrics_utils.py)
+-   [src/data/](../tree/master/src/data)
+-   [src/data/metrics_data.py](../blob/master/src/data/metrics_data.py)
+-   [src/services/metrics_utils.py](../blob/master/src/services/metrics_utils.py)
