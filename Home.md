@@ -8,7 +8,7 @@
 * ### [src/services](https://github.com/iuryFilho/safs/wiki/Services)
 * ### [src/static](https://github.com/iuryFilho/safs/wiki/Static)
 * ### [src/templates](https://github.com/iuryFilho/safs/wiki/Templates)
-## Configurando Funcionalidades
+## Tutoriais
 * ### [Configurações de gráfico](https://github.com/iuryFilho/safs/wiki/Graph-config)
 * ### [Lista de métricas](https://github.com/iuryFilho/safs/wiki/Metric-list)
 * ### [Traduções](https://github.com/iuryFilho/safs/wiki/Translations)
