@@ -1,6 +1,8 @@
-# Configurações de Gráfico
+# Tutorial de Configurações de Gráfico
 
 ## Descrição
+
+Este tutorial fornece um guia passo a passo sobre como adicionar novos parâmetros de configuração para gráficos.
 
 ## Arquivos Utilizados
 
