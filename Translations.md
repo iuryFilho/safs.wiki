@@ -12,7 +12,7 @@ Este tutorial fornece um guia passo a passo sobre como adicionar novas traduçõ
 
 1. Em `translations_data.py`, adicione a nova tradução a algum dicionário com a chave correspondente em inglês. Certifique-se de seguir o formato existente. Caso o dicionário não exista, crie um novo dicionário para a categoria apropriada. Para traduções de métricas em português, utilize o dicionário `METRICS_PT`.
 
-## Exemplo de Adição de Tradução
+## Exemplo de Adição de Traduções
 
 1. Em `translations_data.py`:
 
