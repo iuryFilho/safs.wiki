@@ -3,7 +3,7 @@
 ## Descrição
 
 Este tutorial fornece um guia passo a passo sobre como adicionar novos parâmetros de configuração para gráficos.
-[Data](../Data)
+[Data](./Data)
 ## Arquivos Utilizados
 
 -   `default_data.py`: [`src/data/default_data.py`](../blob/master/src/data/default_data.py)
