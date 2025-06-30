@@ -11,7 +11,4 @@
 ## Tutoriais
 * ### [Configurações de gráfico](https://github.com/iuryFilho/safs/wiki/Graph-config)
 * ### [Lista de métricas](https://github.com/iuryFilho/safs/wiki/Metric-list)
-* ### [Traduções](https://github.com/iuryFilho/safs/wiki/Translations)
 * ### [Tipos de gráfico](https://github.com/iuryFilho/safs/wiki/Graph-types)
-* ### [Tipos de métrica](https://github.com/iuryFilho/safs/wiki/Metric-types)
-* ### [Formatos de exportação](https://github.com/iuryFilho/safs/wiki/Exportation-formats)
